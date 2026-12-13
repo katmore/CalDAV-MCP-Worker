@@ -23,7 +23,7 @@
     "@cloudflare/workers-oauth-provider": "0.8.3",
     "@modelcontextprotocol/server": "2.4.0",
     "agents": "0.36.0",
-    "hono": "4.13.18",
+    "hono": "5.0.2",
     "ical.js": "2.2.1",
     "just-pick": "4.2.0",
     "tsdav": "2.5.2",
