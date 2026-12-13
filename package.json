@@ -20,7 +20,7 @@
     "docs": "node dev/refresh-docs.mjs"
   },
   "dependencies": {
-    "@cloudflare/workers-oauth-provider": "0.8.3",
+    "@cloudflare/workers-oauth-provider": "0.10.6",
     "@modelcontextprotocol/server": "2.4.0",
     "agents": "0.36.0",
     "hono": "5.0.2",
